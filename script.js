@@ -1,109 +1,156 @@
 
 const questions = [
-{
-question: "What should you do with an old phone?",
-answers: [
-"Throw it in the normal rubbish",
-"Repair or recycle it responsibly",
-"Leave it outside"
-],
-correct: 1,
-explanation: "Correct! Repairing and recycling helps reduce electronic waste."
-},
-{
-question: "Why is electronic waste dangerous?",
-answers: [
-"It can contain harmful materials",
-"It makes devices faster",
-"It improves the environment"
-],
-correct: 0,
-explanation: "Correct! Electronic waste can contain substances harmful to the environment."
-},
-{
-question: "What does SDG 12 promote?",
-answers: [
-"Buying more products",
-"Responsible consumption and production",
-"Throwing away old devices"
-],
-correct: 1,
-explanation: "Correct! SDG 12 promotes sustainable consumption and production."
-}
+  {
+    question: "What should you do with an old phone?",
+    answers: [
+      "Throw it in the normal rubbish",
+      "Repair or recycle it responsibly",
+      "Leave it outside"
+    ],
+    correct: 1,
+    explanation: "Correct! Repairing and recycling helps reduce electronic waste."
+  },
+  {
+    question: "Why is electronic waste dangerous?",
+    answers: [
+      "It can contain harmful materials",
+      "It makes devices faster",
+      "It improves the environment"
+    ],
+    correct: 0,
+    explanation: "Correct! Electronic waste can contain substances harmful to the environment."
+  },
+  {
+    question: "What does SDG 12 promote?",
+    answers: [
+      "Buying more products",
+      "Responsible consumption and production",
+      "Throwing away old devices"
+    ],
+    correct: 1,
+    explanation: "Correct! SDG 12 promotes sustainable consumption and production."
+  }
 ];
 
 let current = 0;
 let score = 0;
 let answered = false;
 
+const questionElement = document.getElementById("question");
+const optionsElement = document.getElementById("options");
+const feedbackElement = document.getElementById("feedback");
+const nextButton = document.getElementById("nextButton");
+const progressElement = document.getElementById("progress");
+const scoreElement = document.getElementById("score");
+
 function showQuestion() {
-const q = questions[current];
+  const q = questions[current];
 
-document.getElementById("question").textContent = q.question;
-document.getElementById("options").innerHTML = "";
-document.getElementById("feedback").textContent = "";
+  questionElement.textContent = q.question;
+  optionsElement.innerHTML = "";
+  feedbackElement.textContent = "";
 
-answered = false;
+  progressElement.textContent =
+    `QUESTION ${current + 1} / ${questions.length}`;
 
-q.answers.forEach((answer, index) => {
-const button = document.createElement("button");
-button.textContent = answer;
+  scoreElement.textContent = `Score: ${score}`;
 
-button.onclick = () => {
-if (answered) return;
+  nextButton.textContent =
+    current === questions.length - 1
+      ? "See my results →"
+      : "Next question →";
 
-answered = true;
+  answered = false;
+  nextButton.disabled = true;
 
-if (index === q.correct) {
-score++;
-document.getElementById("feedback").textContent =
-"✓ " + q.explanation;
-} else {
-document.getElementById("feedback").textContent =
-"Not quite! " + q.explanation;
+  q.answers.forEach((answer, index) => {
+    const button = document.createElement("button");
+
+    button.textContent = answer;
+    button.type = "button";
+
+    button.addEventListener("click", () => {
+      if (answered) return;
+
+      answered = true;
+
+      const correct = index === q.correct;
+
+      if (correct) {
+        score++;
+        button.classList.add("correct");
+        feedbackElement.textContent = "✓ " + q.explanation;
+      } else {
+        button.classList.add("incorrect");
+        feedbackElement.textContent =
+          "Not quite! " + q.explanation;
+
+        optionsElement.children[q.correct]
+          .classList.add("correct");
+      }
+
+      Array.from(optionsElement.children).forEach(
+        option => option.disabled = true
+      );
+
+      scoreElement.textContent = `Score: ${score}`;
+      nextButton.disabled = false;
+    });
+
+    optionsElement.appendChild(button);
+  });
 }
 
-button.style.background = "#cde8c7";
-};
+function showResults() {
+  questionElement.textContent = "Quiz completed! 🎉";
 
-document.getElementById("options").appendChild(button);
-});
+  optionsElement.innerHTML = "";
+
+  progressElement.textContent = "QUIZ FINISHED";
+  scoreElement.textContent = `Final score: ${score}/3`;
+
+  let message = "";
+
+  if (score === 3) {
+    message = "Excellent! You know a lot about sustainability!";
+  } else if (score === 2) {
+    message = "Great job! You are learning how to protect our planet!";
+  } else if (score === 1) {
+    message = "Good effort! Keep learning about electronic waste!";
+  } else {
+    message = "Keep learning! Every small action makes a difference.";
+  }
+
+  feedbackElement.textContent =
+    `${message} Thank you for participating in Aleks and Tian's SDG quiz!`;
+
+  nextButton.textContent = "Try again ↻";
+  nextButton.disabled = false;
+
+  nextButton.onclick = restartQuiz;
 }
 
 function nextQuestion() {
-if (!answered) {
-document.getElementById("feedback").textContent =
-"Please select an answer first.";
-return;
+  if (!answered) return;
+
+  if (current < questions.length - 1) {
+    current++;
+    showQuestion();
+  } else {
+    showResults();
+  }
 }
 
-current++;
+function restartQuiz() {
+  current = 0;
+  score = 0;
+  answered = false;
 
-if (current < questions.length) {
-showQuestion();
-} else {
-document.getElementById("question").textContent =
-"Quiz completed!";
+  nextButton.onclick = nextQuestion;
 
-document.getElementById("options").innerHTML = "";
-
-document.getElementById("feedback").textContent =
-"Your score: " + score + " / " + questions.length +
-". Thank you for participating in Aleks Kudic's SDG quiz!";
-
-const restart = document.createElement("button");
-restart.textContent = "Try again ↻";
-restart.className = "btn btn-dark";
-
-restart.onclick = () => {
-current = 0;
-score = 0;
-showQuestion();
-};
-
-document.getElementById("options").appendChild(restart);
-}
+  showQuestion();
 }
 
-showQuestion();
+nextButton.addEventListener("click", nextQuestion);
 
+showQuestion();
