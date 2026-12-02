@@ -1,15 +1,15 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
 
 :root {
-  --green: #315d43;
-  --dark-green: #203d2e;
-  --light-green: #dcebd8;
-  --cream: #f7f6ef;
+  --green: #a32635;
+  --dark-green: #681522;
+  --light-green: #f3d4d7;
+  --cream: #fff3f3;
   --white: #ffffff;
-  --dark: #202820;
-  --grey: #737b72;
-  --border: #e4e6dc;
+  --dark: #351116;
+  --grey: #956b70;
+  --border: #edcdd1;
 }
 
 * {
@@ -45,7 +45,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(247, 246, 239, 0.96);
+  background: rgba(255, 243, 243, 0.96);
   backdrop-filter: blur(12px);
   display: flex;
   justify-content: space-between;
@@ -76,19 +76,19 @@ button {
 .nav nav a {
   font-size: 13px;
   font-weight: 600;
-  color: #555d54;
+  color: #87545b;
   transition: color 0.3s;
 }
 
 .nav nav a:hover {
-  color: var(--green);
+  color: #c12e43;
 }
 
 /* HERO */
 
 .hero {
   background:
-    linear-gradient(110deg, rgba(20, 45, 31, 0.95), rgba(39, 78, 52, 0.87)),
+    linear-gradient(110deg, rgba(75, 8, 21, 0.96), rgba(160, 30, 50, 0.88)),
     url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2000&q=85');
   background-size: cover;
   background-position: center;
@@ -112,7 +112,7 @@ button {
 }
 
 .eyebrow {
-  color: #c4dfbb;
+  color: #ffc0c9;
 }
 
 .sdg-chip {
@@ -144,13 +144,13 @@ button {
 .closing h2 em {
   font-family: 'Playfair Display', serif;
   font-weight: 600;
-  color: #b7d7a9;
+  color: #ffabb8;
 }
 
 .lead {
   max-width: 560px;
   font-size: 17px;
-  color: #e1e9df;
+  color: #ffe3e6;
   line-height: 1.9;
 }
 
@@ -177,12 +177,12 @@ button {
 }
 
 .btn-light {
-  background: white;
-  color: var(--dark-green);
+  background: #fff0f2;
+  color: #791c2c;
 }
 
 .btn-light:hover {
-  background: var(--light-green);
+  background: #f3c5cc;
   transform: translateY(-3px);
 }
 
@@ -193,16 +193,16 @@ button {
 
 .btn-outline:hover {
   background: white;
-  color: var(--dark-green);
+  color: #791c2c;
 }
 
 .btn-dark {
-  background: var(--green);
+  background: #a32635;
   color: white;
 }
 
 .btn-dark:hover {
-  background: var(--dark-green);
+  background: #681522;
   transform: translateY(-2px);
 }
 
@@ -221,7 +221,7 @@ button {
 }
 
 .kicker {
-  color: var(--green);
+  color: #a32635;
 }
 
 .section-heading h2 {
@@ -233,7 +233,7 @@ button {
 
 .accent {
   font-family: 'Playfair Display', serif;
-  color: var(--green);
+  color: #b52c40;
   font-style: italic;
 }
 
@@ -258,12 +258,12 @@ button {
 }
 
 .problem-main {
-  background: white;
+  background: #fffafa;
   border: 1px solid var(--border);
 }
 
 .small-tag {
-  color: var(--green);
+  color: #a32635;
 }
 
 .problem-main h3,
@@ -283,7 +283,7 @@ button {
 .text-link {
   display: inline-block;
   margin-top: 12px;
-  color: var(--green);
+  color: #a32635;
   font-size: 13px;
   font-weight: 800;
 }
@@ -293,7 +293,7 @@ button {
 }
 
 .fact-card {
-  background: var(--light-green);
+  background: #f0cbd0;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -301,21 +301,21 @@ button {
 
 .fact-icon {
   font-size: 54px;
-  color: var(--green);
+  color: #a32635;
 }
 
 .fact-bottom {
   font-size: 10px;
   letter-spacing: 2px;
   font-weight: 800;
-  color: var(--green);
+  color: #8d2031;
   margin-top: 20px;
 }
 
 /* GALLERY */
 
 .gallery-section {
-  background: #eeefe7;
+  background: #f8dfe2;
 }
 
 .photo-grid {
@@ -325,7 +325,7 @@ button {
 }
 
 .photo {
-  background: white;
+  background: #fffafa;
   border-radius: 8px;
   overflow: hidden;
   padding-bottom: 22px;
@@ -334,7 +334,7 @@ button {
 
 .photo:hover {
   transform: translateY(-6px);
-  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  box-shadow: 0 15px 35px rgba(120,20,40,0.12);
 }
 
 .photo img {
@@ -364,7 +364,7 @@ button {
 }
 
 .interactive-card {
-  background: white;
+  background: #fffafa;
   padding: 35px;
   border: 1px solid var(--border);
   border-radius: 9px;
@@ -395,7 +395,7 @@ button {
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  color: var(--green);
+  color: #a32635;
   font-size: 11px;
   font-weight: 800;
   margin: 25px 0;
@@ -414,18 +414,18 @@ button {
 
 #options button {
   text-align: left;
-  background: #f5f6f1;
-  border: 1px solid var(--border);
+  background: #fff0f2;
+  border: 1px solid #edcdd1;
   border-radius: 5px;
   padding: 13px 16px;
   cursor: pointer;
-  color: var(--dark);
+  color: #531722;
   transition: 0.2s;
 }
 
 #options button:hover:not(:disabled) {
-  border-color: var(--green);
-  background: var(--light-green);
+  border-color: #a32635;
+  background: #f3d4d7;
 }
 
 #options button:disabled {
@@ -434,20 +434,20 @@ button {
 }
 
 #options button.correct {
-  background: #dcebd8;
-  border-color: #76a66e;
+  background: #f0c2c9;
+  border-color: #a32635;
 }
 
 #options button.incorrect {
-  background: #f8e5e0;
-  border-color: #d89c8d;
+  background: #f8dfe2;
+  border-color: #c46b78;
 }
 
 #feedback {
   min-height: 50px;
   margin: 15px 0;
   font-size: 13px;
-  color: var(--green);
+  color: #a32635;
 }
 
 #nextButton {
@@ -459,7 +459,7 @@ button {
 .tips {
   margin-top: 65px;
   padding: 40px;
-  background: var(--light-green);
+  background: #f0cbd0;
   border-radius: 9px;
 }
 
@@ -476,7 +476,7 @@ button {
 
 .tip-grid span {
   font-size: 13px;
-  color: var(--green);
+  color: #a32635;
   font-weight: 800;
 }
 
@@ -487,13 +487,13 @@ button {
 
 .tip-grid p {
   font-size: 13px;
-  color: var(--grey);
+  color: #87545b;
 }
 
 /* JOURNEY */
 
 .journey-section {
-  background: #eeefe7;
+  background: #f8dfe2;
 }
 
 .timeline {
@@ -504,14 +504,14 @@ button {
 
 .timeline > div {
   padding: 28px 20px;
-  background: white;
+  background: #fffafa;
   border-radius: 8px;
-  border-top: 3px solid var(--green);
+  border-top: 3px solid #a32635;
 }
 
 .timeline b {
   font-size: 13px;
-  color: var(--green);
+  color: #a32635;
 }
 
 .timeline h3 {
@@ -533,7 +533,7 @@ button {
 }
 
 .student {
-  background: white;
+  background: #fffafa;
   border: 1px solid var(--border);
   border-radius: 9px;
   padding: 35px;
@@ -545,8 +545,8 @@ button {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: var(--light-green);
-  color: var(--green);
+  background: #f0cbd0;
+  color: #a32635;
   font-family: 'Playfair Display', serif;
   font-size: 34px;
   margin-bottom: 25px;
@@ -566,13 +566,13 @@ button {
 
 .closing {
   text-align: center;
-  background: var(--dark-green);
+  background: #681522;
   color: white;
   padding: 100px 20px;
 }
 
 .closing .kicker {
-  color: #b7d7a9;
+  color: #ffabb8;
 }
 
 .closing h2 {
@@ -582,7 +582,7 @@ button {
 }
 
 .closing p {
-  color: #d5e0d4;
+  color: #f4cbd0;
   margin-bottom: 10px;
 }
 
@@ -598,7 +598,7 @@ footer {
   justify-content: space-between;
   align-items: center;
   gap: 25px;
-  background: #192e22;
+  background: #420d18;
   color: white;
 }
 
@@ -609,7 +609,7 @@ footer strong {
 
 footer p {
   font-size: 12px;
-  color: #c0cfc1;
+  color: #edc5cb;
 }
 
 footer a:hover {
