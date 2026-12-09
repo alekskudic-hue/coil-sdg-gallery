@@ -2,126 +2,331 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SDG 12 - Responsible Consumption</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aleks Kudic and Tian Berlot - COIL SDG 12 Student Project">
+  <title>Aleks Kudic & Tian Berlot | SDG LAB</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<header class="hero">
-    <nav>
-        <h2>SDG 12</h2>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#problem">The Problem</a></li>
-            <li><a href="#solutions">Solutions</a></li>
-            <li><a href="#team">Meet the Team</a></li>
-            <li><a href="#quiz">Quiz</a></li>
-        </ul>
-    </nav>
+<header class="nav">
+  <a class="brand" href="#home">✳ ALEKS & TIAN <span>/ SDG LAB</span></a>
 
-    <div class="hero-content">
-        <h1>Reduce Electronic Waste</h1>
-        <p>Think before you throw away. Repair, reuse and recycle!</p>
-        <a href="#about" class="btn">Learn More</a>
-    </div>
+  <nav>
+    <a href="#problem">The Problem</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#solutions">Take Action</a>
+    <a href="#journey">Our Journey</a>
+    <a href="#team">About Us</a>
+  </nav>
 </header>
 
-<section id="about" class="section">
-    <h2>About SDG 12</h2>
-    <p>
-        Sustainable Development Goal 12 focuses on responsible
-        consumption and production. It encourages us to reduce waste,
-        reuse products and make better choices for our planet.
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <span class="eyebrow">COIL PROJECT 2026 · STUDENT SHOWCASE</span>
+
+    <div class="sdg-chip">
+      SDG 12 <span>Responsible Consumption & Production</span>
+    </div>
+
+    <h1>Small actions.<br><em>Big impact.</em></h1>
+
+    <p class="lead">
+      Hello! We are Aleks Kudic and Tian Berlot.
+      Welcome to our COIL project! Together, we explore
+      how we can reduce electronic waste, reuse
+      technology and protect our planet.
     </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-light" href="#gallery">Explore our gallery ↗</a>
+      <a class="btn btn-outline" href="#solutions">Take the quiz →</a>
+    </div>
+  </div>
 </section>
 
-<section id="problem" class="section">
-    <h2>The Problem: Electronic Waste</h2>
+<!-- PROBLEM -->
+<section class="section intro" id="problem">
+  <div class="section-heading">
+    <div>
+      <span class="kicker">01 / UNDERSTAND</span>
+      <h2>The problem <span class="accent">we see.</span></h2>
+    </div>
+    <p>Understanding electronic waste and why it matters.</p>
+  </div>
+
+  <div class="problem-grid">
+    <article class="problem-main">
+      <span class="small-tag">OUR CHALLENGE</span>
+      <h3>Electronic waste is growing.</h3>
+
+      <p>
+        Every year, people throw away millions of electronic
+        devices. Phones, computers and batteries contain
+        materials that can harm the environment if they
+        are not disposed of correctly.
+      </p>
+
+      <p>
+        Instead of buying new devices all the time,
+        we should repair, reuse and recycle our electronics.
+        Small changes can make a big difference.
+      </p>
+
+      <a class="text-link"
+         href="https://sdgs.un.org/goals/goal12"
+         target="_blank" rel="noopener noreferrer">
+        Learn more about SDG 12 ↗
+      </a>
+    </article>
+
+    <aside class="fact-card">
+      <div class="fact-icon">↺</div>
+      <h3>Think before you replace.</h3>
+      <p>
+        Can you repair your old phone?
+        Can someone else reuse your computer?
+        Let's make better choices.
+      </p>
+      <span class="fact-bottom">RETHINK · REUSE · RECYCLE</span>
+    </aside>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+  <div class="section-heading">
+    <div>
+      <span class="kicker">02 / DOCUMENT</span>
+      <h2>Through <span class="accent">our lens.</span></h2>
+    </div>
     <p>
-        Electronic waste, also called e-waste, includes old phones,
-        computers, televisions and other electronic devices.
-        When electronics are thrown away incorrectly, they can
-        harm the environment.
+      A collection of photographs showing electronic waste,
+      technology and possible solutions.
     </p>
+  </div>
 
-    <div class="gallery">
-        <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=800" alt="Electronic devices">
-        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800" alt="Working with technology">
-        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800" alt="Computer circuit board">
+  <div class="photo-grid">
+
+    <div class="photo">
+      <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=800&q=85" alt="Electronic devices">
+      <h3>Electronic Waste</h3>
+      <p>Old technology that is no longer used.</p>
     </div>
+
+    <div class="photo">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=85" alt="Modern technology">
+      <h3>Technology Today</h3>
+      <p>Our everyday electronic devices.</p>
+    </div>
+
+    <div class="photo">
+      <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=800&q=85" alt="Electronics repair">
+      <h3>Repair Instead</h3>
+      <p>Giving devices a second life.</p>
+    </div>
+
+    <div class="photo">
+      <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=85" alt="Recycling">
+      <h3>Recycling</h3>
+      <p>Recycling materials responsibly.</p>
+    </div>
+
+    <div class="photo">
+      <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=85" alt="Reusable laptop">
+      <h3>Reuse</h3>
+      <p>Using technology for longer.</p>
+    </div>
+
+    <div class="photo">
+      <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=85" alt="Sustainable energy">
+      <h3>Our Future</h3>
+      <p>Building a cleaner environment.</p>
+    </div>
+
+  </div>
 </section>
 
-<section id="solutions" class="section">
-    <h2>How Can We Help?</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>Repair</h3>
-            <p>Fix broken electronics instead of immediately replacing them.</p>
-            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800" alt="Repairing electronics">
-        </div>
-
-        <div class="card">
-            <h3>Reuse</h3>
-            <p>Give old devices a second life by donating or selling them.</p>
-            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800" alt="Laptop">
-        </div>
-
-        <div class="card">
-            <h3>Recycle</h3>
-            <p>Take old electronics to proper recycling collection points.</p>
-            <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800" alt="Recycling">
-        </div>
+<!-- ACTION -->
+<section class="section action-section" id="solutions">
+  <div class="section-heading">
+    <div>
+      <span class="kicker">03 / ACT</span>
+      <h2>Ideas into <span class="accent">action.</span></h2>
     </div>
+    <p>Test your knowledge about electronic waste!</p>
+  </div>
+
+  <div class="action-grid">
+
+    <article class="interactive-card">
+      <span class="small-tag">INTERACTIVE QUIZ</span>
+      <h3>Test your knowledge!</h3>
+      <p>Answer these three questions.</p>
+
+      <div id="quiz">
+        <div class="quiz-progress">
+          <span id="progress">QUESTION 1 / 3</span>
+          <span id="score">Score: 0</span>
+        </div>
+
+        <h4 id="question"></h4>
+        <div id="options"></div>
+        <p id="feedback" aria-live="polite"></p>
+
+        <button id="nextButton" class="btn btn-dark" type="button" disabled>
+          Next question →
+        </button>
+      </div>
+    </article>
+
+    <article class="interactive-card">
+      <span class="small-tag">OUR MESSAGE</span>
+      <h3>Make a difference!</h3>
+      <p>What is the best way to reduce electronic waste?</p>
+
+      <ul>
+        <li>Repair old devices.</li>
+        <li>Donate electronics that still work.</li>
+        <li>Recycle broken devices correctly.</li>
+        <li>Buy only what you really need.</li>
+      </ul>
+    </article>
+
+  </div>
+
+  <div class="tips">
+    <h3>Three actions you can take today</h3>
+
+    <div class="tip-grid">
+      <div>
+        <span>01</span>
+        <h4>Repair</h4>
+        <p>Fix your electronics instead of replacing them.</p>
+      </div>
+
+      <div>
+        <span>02</span>
+        <h4>Reuse</h4>
+        <p>Donate old devices that still work.</p>
+      </div>
+
+      <div>
+        <span>03</span>
+        <h4>Recycle</h4>
+        <p>Dispose of electronic waste responsibly.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="team" class="section">
-    <h2>Meet the Team</h2>
-    <p>We are Aleks Kudic and Tian Berlot. We created this project to raise awareness about electronic waste and responsible consumption.</p>
-
-    <div class="team-videos">
-
-        <div class="team-video">
-            <h3>Aleks Kudic</h3>
-            <iframe
-                src="https://www.youtube.com/embed/897ELK_Bjhk"
-                title="Aleks Kudic video"
-                allowfullscreen>
-            </iframe>
-        </div>
-
-        <div class="team-video">
-            <h3>Tian Berlot</h3>
-            <iframe
-                src="https://www.youtube.com/embed/C_Q-kOEVerM"
-                title="Tian Berlot video"
-                allowfullscreen>
-            </iframe>
-        </div>
-
+<!-- JOURNEY -->
+<section class="section journey-section" id="journey">
+  <div class="section-heading">
+    <div>
+      <span class="kicker">04 / CREATE</span>
+      <h2>Our <span class="accent">journey.</span></h2>
     </div>
+    <p>How we developed our COIL project.</p>
+  </div>
+
+  <div class="timeline">
+    <div>
+      <b>01</b>
+      <h3>Research</h3>
+      <p>We researched SDG 12 and electronic waste.</p>
+    </div>
+
+    <div>
+      <b>02</b>
+      <h3>Photography</h3>
+      <p>We collected photographs related to our topic.</p>
+    </div>
+
+    <div>
+      <b>03</b>
+      <h3>Website</h3>
+      <p>We designed and created our interactive website.</p>
+    </div>
+
+    <div>
+      <b>04</b>
+      <h3>Sharing</h3>
+      <p>We prepared our project to share with others.</p>
+    </div>
+  </div>
 </section>
 
-<section id="quiz" class="section">
-    <h2>Test Your Knowledge!</h2>
-
-    <div class="quiz-container">
-        <p id="progress">Question 1 of 3</p>
-        <h3 id="question">Loading question...</h3>
-        <div id="answers"></div>
-        <p id="feedback"></p>
-        <button id="next-btn">Next Question</button>
+<!-- TEAM -->
+<section class="section team-section" id="team">
+  <div class="section-heading">
+    <div>
+      <span class="kicker">05 / CONNECT</span>
+      <h2>Meet <span class="accent">the team.</span></h2>
     </div>
+    <p>The students behind this project.</p>
+  </div>
+
+  <div class="team-grid">
+
+    <article class="student">
+      <div class="avatar">A</div>
+      <span class="small-tag">STUDENT / CREATOR</span>
+      <h3>Aleks Kudic</h3>
+      <p>
+        I am Aleks Kudic, and together with Tian Berlot,
+        I am working on this COIL project about Sustainable
+        Development Goal 12. Our goal is to show how small
+        everyday actions can help protect our environment.
+      </p>
+    </article>
+
+    <article class="student">
+      <div class="avatar">T</div>
+      <span class="small-tag">STUDENT / CREATOR</span>
+      <h3>Tian Berlot</h3>
+      <p>
+        I am Tian Berlot, and together with Aleks Kudic,
+        I am exploring ways to reduce electronic waste
+        and encourage responsible consumption.
+        We believe everyone can contribute to
+        a cleaner and more sustainable future.
+      </p>
+    </article>
+
+  </div>
 </section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <span class="kicker">06 / INSPIRE</span>
+  <h2>Every small action<br><em>makes a difference.</em></h2>
+  <p>A project by Aleks Kudic and Tian Berlot.</p>
+  <p>Let's create a better and cleaner future together!</p>
+  <a class="btn btn-light" href="#home">Back to the top ↑</a>
+</section>
+
+</main>
 
 <footer>
-    <p>COIL Project | SDG 12 | Aleks Kudic & Tian Berlot</p>
-</footer>
+  <div>
+    <strong>ALEKS KUDIC & TIAN BERLOT / SDG LAB</strong>
+    <p>COIL Student Project · 2026</p>
+  </div>
 
-<script src="script.js"></script>
+  <p>
+    <a href="https://sdgs.un.org/goals/goal12"
+       target="_blank" rel="noopener noreferrer">
+      UN Sustainable Development Goal 12 ↗
+    </a>
+  </p>
+</footer>
 
 </body>
 </html>
