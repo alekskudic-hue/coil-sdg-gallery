@@ -89,9 +89,9 @@ function showQuestion() {
           .classList.add("correct");
       }
 
-      Array.from(optionsElement.children).forEach(
-        option => option.disabled = true
-      );
+      Array.from(optionsElement.children).forEach(option => {
+        option.disabled = true;
+      });
 
       scoreElement.textContent = `Score: ${score}`;
       nextButton.disabled = false;
@@ -103,7 +103,6 @@ function showQuestion() {
 
 function showResults() {
   questionElement.textContent = "Quiz completed! 🎉";
-
   optionsElement.innerHTML = "";
 
   progressElement.textContent = "QUIZ FINISHED";
@@ -126,8 +125,6 @@ function showResults() {
 
   nextButton.textContent = "Try again ↻";
   nextButton.disabled = false;
-
-  nextButton.onclick = restartQuiz;
 }
 
 function nextQuestion() {
@@ -145,12 +142,18 @@ function restartQuiz() {
   current = 0;
   score = 0;
   answered = false;
-
-  nextButton.onclick = nextQuestion;
-
   showQuestion();
 }
 
-nextButton.addEventListener("click", nextQuestion);
+nextButton.addEventListener("click", () => {
+  if (current === questions.length - 1 && answered) {
+    // The final question leads to results.
+    showResults();
+  } else if (progressElement.textContent === "QUIZ FINISHED") {
+    restartQuiz();
+  } else {
+    nextQuestion();
+  }
+});
 
 showQuestion();
