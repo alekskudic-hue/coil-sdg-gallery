@@ -629,5 +629,11 @@ footer a {
   .student {
     padding: 25px;
   }
-
+  @media (max-width: 550px) {
+  .avatar {
+    width: 165px;
+    height: 165px;
+    font-size: 75px;
+  }
+}
 }
